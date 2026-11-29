@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-11-27T14:32:51.540Z",
+ "updated_at": "2026-11-28T14:13:02.084Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,38 +21,38 @@
    "month": "2026-11",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-11/",
    "summary": {
-    "discounted_offers_compared": 780,
-    "distinct_products": 597,
+    "discounted_offers_compared": 779,
+    "distinct_products": 596,
     "cheaper_online": 201,
     "cheaper_online_percent": 26,
     "cheaper_in_flyer": 347,
-    "cheaper_in_flyer_percent": 44,
-    "similar_price": 232,
-    "similar_price_percent": 30,
+    "cheaper_in_flyer_percent": 45,
+    "similar_price": 231,
+    "similar_price_percent": 29,
     "certified_fake_discounts": 64,
     "certified_real_discounts": 196,
-    "median_saving_online_percent": 9.92
+    "median_saving_online_percent": 9.76
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 55498,
+    "flyer_offers_with_printed_previous_price": 55489,
     "with_printed_model_code": 1628,
-    "with_online_price_same_code": 1084,
-    "compared_after_removing_duplicates_and_conditional_prices": 780
+    "with_online_price_same_code": 1083,
+    "compared_after_removing_duplicates_and_conditional_prices": 779
    },
    "chains": [
     {
      "chain": "trony",
      "chain_name": "Trony",
-     "discounted_offers_compared": 132,
-     "cheaper_online": 41,
+     "discounted_offers_compared": 131,
+     "cheaper_online": 40,
      "cheaper_online_percent": 31,
      "cheaper_in_flyer": 44,
-     "cheaper_in_flyer_percent": 33,
+     "cheaper_in_flyer_percent": 34,
      "similar_price": 47,
-     "similar_price_percent": 36,
+     "similar_price_percent": 35,
      "certified_fake_discounts": 11,
      "certified_real_discounts": 23,
-     "median_saving_online_percent": 8.05
+     "median_saving_online_percent": 7.95
     },
     {
      "chain": "euronics",
@@ -86,15 +86,15 @@
      "chain": "leonardelli",
      "chain_name": "Leonardelli",
      "discounted_offers_compared": 125,
-     "cheaper_online": 29,
-     "cheaper_online_percent": 23,
+     "cheaper_online": 30,
+     "cheaper_online_percent": 24,
      "cheaper_in_flyer": 54,
      "cheaper_in_flyer_percent": 43,
-     "similar_price": 42,
-     "similar_price_percent": 34,
+     "similar_price": 41,
+     "similar_price_percent": 33,
      "certified_fake_discounts": 9,
      "certified_real_discounts": 32,
-     "median_saving_online_percent": 7.89
+     "median_saving_online_percent": 7.84
     },
     {
      "chain": "expert",
