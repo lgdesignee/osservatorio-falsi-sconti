@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-11-28T14:13:02.084Z",
+ "updated_at": "2026-11-30T05:20:21.291Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,23 +21,23 @@
    "month": "2026-11",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-11/",
    "summary": {
-    "discounted_offers_compared": 779,
-    "distinct_products": 596,
-    "cheaper_online": 201,
-    "cheaper_online_percent": 26,
-    "cheaper_in_flyer": 347,
+    "discounted_offers_compared": 791,
+    "distinct_products": 604,
+    "cheaper_online": 200,
+    "cheaper_online_percent": 25,
+    "cheaper_in_flyer": 358,
     "cheaper_in_flyer_percent": 45,
-    "similar_price": 231,
-    "similar_price_percent": 29,
-    "certified_fake_discounts": 64,
-    "certified_real_discounts": 196,
-    "median_saving_online_percent": 9.76
+    "similar_price": 233,
+    "similar_price_percent": 30,
+    "certified_fake_discounts": 65,
+    "certified_real_discounts": 206,
+    "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 55489,
-    "with_printed_model_code": 1628,
-    "with_online_price_same_code": 1083,
-    "compared_after_removing_duplicates_and_conditional_prices": 779
+    "flyer_offers_with_printed_previous_price": 61631,
+    "with_printed_model_code": 1641,
+    "with_online_price_same_code": 1097,
+    "compared_after_removing_duplicates_and_conditional_prices": 791
    },
    "chains": [
     {
@@ -58,15 +58,15 @@
      "chain": "euronics",
      "chain_name": "Euronics",
      "discounted_offers_compared": 262,
-     "cheaper_online": 79,
+     "cheaper_online": 78,
      "cheaper_online_percent": 30,
      "cheaper_in_flyer": 102,
      "cheaper_in_flyer_percent": 39,
-     "similar_price": 81,
+     "similar_price": 82,
      "similar_price_percent": 31,
      "certified_fake_discounts": 26,
      "certified_real_discounts": 54,
-     "median_saving_online_percent": 11.43
+     "median_saving_online_percent": 11.46
     },
     {
      "chain": "elettrosintesi",
@@ -113,15 +113,15 @@
     {
      "chain": "conad",
      "chain_name": "Conad",
-     "discounted_offers_compared": 33,
+     "discounted_offers_compared": 44,
      "cheaper_online": 0,
      "cheaper_online_percent": 0,
-     "cheaper_in_flyer": 32,
-     "cheaper_in_flyer_percent": 97,
-     "similar_price": 1,
-     "similar_price_percent": 3,
+     "cheaper_in_flyer": 42,
+     "cheaper_in_flyer_percent": 95,
+     "similar_price": 2,
+     "similar_price_percent": 5,
      "certified_fake_discounts": 0,
-     "certified_real_discounts": 21,
+     "certified_real_discounts": 30,
      "median_saving_online_percent": null
     }
    ],
@@ -404,8 +404,8 @@
     "median_saving_online_percent": 10.64
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 53127,
-    "with_printed_model_code": 1802,
+    "flyer_offers_with_printed_previous_price": 52727,
+    "with_printed_model_code": 1790,
     "with_online_price_same_code": 1161,
     "compared_after_removing_duplicates_and_conditional_prices": 937
    },
@@ -788,8 +788,8 @@
     "median_saving_online_percent": 9.68
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 16656,
-    "with_printed_model_code": 379,
+    "flyer_offers_with_printed_previous_price": 16256,
+    "with_printed_model_code": 367,
     "with_online_price_same_code": 207,
     "compared_after_removing_duplicates_and_conditional_prices": 181
    },
