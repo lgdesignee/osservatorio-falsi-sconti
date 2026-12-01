@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-11-30T05:20:21.291Z",
+ "updated_at": "2026-11-30T16:56:04.466Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -23,18 +23,18 @@
    "summary": {
     "discounted_offers_compared": 791,
     "distinct_products": 604,
-    "cheaper_online": 200,
+    "cheaper_online": 199,
     "cheaper_online_percent": 25,
-    "cheaper_in_flyer": 358,
+    "cheaper_in_flyer": 359,
     "cheaper_in_flyer_percent": 45,
     "similar_price": 233,
     "similar_price_percent": 30,
     "certified_fake_discounts": 65,
     "certified_real_discounts": 206,
-    "median_saving_online_percent": 9.84
+    "median_saving_online_percent": 9.92
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 61631,
+    "flyer_offers_with_printed_previous_price": 61638,
     "with_printed_model_code": 1641,
     "with_online_price_same_code": 1097,
     "compared_after_removing_duplicates_and_conditional_prices": 791
@@ -46,27 +46,13 @@
      "discounted_offers_compared": 131,
      "cheaper_online": 40,
      "cheaper_online_percent": 31,
-     "cheaper_in_flyer": 44,
+     "cheaper_in_flyer": 45,
      "cheaper_in_flyer_percent": 34,
-     "similar_price": 47,
+     "similar_price": 46,
      "similar_price_percent": 35,
      "certified_fake_discounts": 11,
      "certified_real_discounts": 23,
      "median_saving_online_percent": 7.95
-    },
-    {
-     "chain": "euronics",
-     "chain_name": "Euronics",
-     "discounted_offers_compared": 262,
-     "cheaper_online": 78,
-     "cheaper_online_percent": 30,
-     "cheaper_in_flyer": 102,
-     "cheaper_in_flyer_percent": 39,
-     "similar_price": 82,
-     "similar_price_percent": 31,
-     "certified_fake_discounts": 26,
-     "certified_real_discounts": 54,
-     "median_saving_online_percent": 11.46
     },
     {
      "chain": "elettrosintesi",
@@ -81,6 +67,20 @@
      "certified_fake_discounts": 5,
      "certified_real_discounts": 8,
      "median_saving_online_percent": 7.72
+    },
+    {
+     "chain": "euronics",
+     "chain_name": "Euronics",
+     "discounted_offers_compared": 262,
+     "cheaper_online": 77,
+     "cheaper_online_percent": 29,
+     "cheaper_in_flyer": 102,
+     "cheaper_in_flyer_percent": 39,
+     "similar_price": 83,
+     "similar_price_percent": 32,
+     "certified_fake_discounts": 26,
+     "certified_real_discounts": 54,
+     "median_saving_online_percent": 11.49
     },
     {
      "chain": "leonardelli",
