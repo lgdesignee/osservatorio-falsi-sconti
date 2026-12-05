@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-03T04:14:43.887Z",
+ "updated_at": "2026-12-04T15:40:05.990Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,38 +21,38 @@
    "month": "2026-12",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-12/",
    "summary": {
-    "discounted_offers_compared": 350,
-    "distinct_products": 262,
-    "cheaper_online": 100,
-    "cheaper_online_percent": 29,
-    "cheaper_in_flyer": 142,
-    "cheaper_in_flyer_percent": 41,
-    "similar_price": 108,
+    "discounted_offers_compared": 394,
+    "distinct_products": 299,
+    "cheaper_online": 111,
+    "cheaper_online_percent": 28,
+    "cheaper_in_flyer": 165,
+    "cheaper_in_flyer_percent": 42,
+    "similar_price": 118,
     "similar_price_percent": 30,
-    "certified_fake_discounts": 33,
-    "certified_real_discounts": 75,
-    "median_saving_online_percent": 7.82
+    "certified_fake_discounts": 34,
+    "certified_real_discounts": 93,
+    "median_saving_online_percent": 7.89
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 23063,
-    "with_printed_model_code": 556,
-    "with_online_price_same_code": 389,
-    "compared_after_removing_duplicates_and_conditional_prices": 350
+    "flyer_offers_with_printed_previous_price": 25703,
+    "with_printed_model_code": 641,
+    "with_online_price_same_code": 442,
+    "compared_after_removing_duplicates_and_conditional_prices": 394
    },
    "chains": [
     {
      "chain": "trony",
      "chain_name": "Trony",
-     "discounted_offers_compared": 107,
-     "cheaper_online": 33,
-     "cheaper_online_percent": 31,
-     "cheaper_in_flyer": 36,
-     "cheaper_in_flyer_percent": 34,
-     "similar_price": 38,
-     "similar_price_percent": 35,
-     "certified_fake_discounts": 8,
-     "certified_real_discounts": 17,
-     "median_saving_online_percent": 7.46
+     "discounted_offers_compared": 131,
+     "cheaper_online": 42,
+     "cheaper_online_percent": 32,
+     "cheaper_in_flyer": 47,
+     "cheaper_in_flyer_percent": 36,
+     "similar_price": 42,
+     "similar_price_percent": 32,
+     "certified_fake_discounts": 9,
+     "certified_real_discounts": 27,
+     "median_saving_online_percent": 8.21
     },
     {
      "chain": "leonardelli",
@@ -78,9 +78,9 @@
      "flyer_price_eur": 1349.99,
      "flyer_previous_price_eur": 2348.99,
      "declared_discount_percent": 43,
-     "online_price_eur": 1043.98,
+     "online_price_eur": 979.99,
      "online_shop": "Amazon",
-     "online_vs_flyer_percent": -23,
+     "online_vs_flyer_percent": -27,
      "certified_fake_discount": true,
      "valid_from": "2026-12-01",
      "valid_until": "2026-12-10",
@@ -272,6 +272,23 @@
      "url": "https://www.prezzinvista.it/volantino-euronics-da-sfogliare/#p24-5"
     },
     {
+     "product": "Samsung Smart TV 4K LED UE98DU9070",
+     "chain": "unieuro",
+     "chain_name": "Unieuro",
+     "also_in_flyers_of": [],
+     "flyer_price_eur": 1299,
+     "flyer_previous_price_eur": 3999,
+     "declared_discount_percent": 68,
+     "online_price_eur": 1622.57,
+     "online_shop": "eBay · yepponitalia",
+     "online_vs_flyer_percent": 25,
+     "certified_fake_discount": false,
+     "valid_from": "2026-12-04",
+     "valid_until": "2026-12-13",
+     "flyer_page": 2,
+     "url": "https://www.prezzinvista.it/volantino-unieuro-da-sfogliare/#p2-1"
+    },
+    {
      "product": "Samsung Frigorifero Combinato Serie 6 Plus RB38C676CS9",
      "chain": "euronics",
      "chain_name": "Euronics",
@@ -321,23 +338,6 @@
      "valid_until": "2026-12-02",
      "flyer_page": 22,
      "url": "https://www.prezzinvista.it/volantino-trony-da-sfogliare/#p22-6"
-    },
-    {
-     "product": "SAMSUNG Lavatrice a carica frontale WW90CGC04DTE",
-     "chain": "conad",
-     "chain_name": "Conad",
-     "also_in_flyers_of": [],
-     "flyer_price_eur": 300.3,
-     "flyer_previous_price_eur": 429,
-     "declared_discount_percent": 30,
-     "online_price_eur": 495,
-     "online_shop": "eBay · ferlegno_commerce",
-     "online_vs_flyer_percent": 65,
-     "certified_fake_discount": false,
-     "valid_from": "2026-11-29",
-     "valid_until": "2026-12-08",
-     "flyer_page": 34,
-     "url": "https://www.prezzinvista.it/conad/"
     }
    ]
   },
@@ -345,23 +345,23 @@
    "month": "2026-11",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-11/",
    "summary": {
-    "discounted_offers_compared": 793,
-    "distinct_products": 606,
+    "discounted_offers_compared": 792,
+    "distinct_products": 605,
     "cheaper_online": 200,
     "cheaper_online_percent": 25,
     "cheaper_in_flyer": 361,
     "cheaper_in_flyer_percent": 46,
-    "similar_price": 232,
+    "similar_price": 231,
     "similar_price_percent": 29,
     "certified_fake_discounts": 65,
     "certified_real_discounts": 207,
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 62636,
-    "with_printed_model_code": 1636,
-    "with_online_price_same_code": 1099,
-    "compared_after_removing_duplicates_and_conditional_prices": 793
+    "flyer_offers_with_printed_previous_price": 62394,
+    "with_printed_model_code": 1633,
+    "with_online_price_same_code": 1097,
+    "compared_after_removing_duplicates_and_conditional_prices": 792
    },
    "chains": [
     {
@@ -715,23 +715,23 @@
    "month": "2026-10",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-10/",
    "summary": {
-    "discounted_offers_compared": 937,
-    "distinct_products": 695,
-    "cheaper_online": 312,
+    "discounted_offers_compared": 926,
+    "distinct_products": 684,
+    "cheaper_online": 310,
     "cheaper_online_percent": 33,
-    "cheaper_in_flyer": 386,
+    "cheaper_in_flyer": 377,
     "cheaper_in_flyer_percent": 41,
     "similar_price": 239,
     "similar_price_percent": 26,
     "certified_fake_discounts": 129,
-    "certified_real_discounts": 229,
+    "certified_real_discounts": 226,
     "median_saving_online_percent": 10.64
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 52729,
-    "with_printed_model_code": 1790,
-    "with_online_price_same_code": 1161,
-    "compared_after_removing_duplicates_and_conditional_prices": 937
+    "flyer_offers_with_printed_previous_price": 52666,
+    "with_printed_model_code": 1771,
+    "with_online_price_same_code": 1149,
+    "compared_after_removing_duplicates_and_conditional_prices": 926
    },
    "chains": [
     {
