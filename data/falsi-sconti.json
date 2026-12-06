@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-04T15:40:05.990Z",
+ "updated_at": "2026-12-05T14:21:31.468Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -25,16 +25,16 @@
     "distinct_products": 299,
     "cheaper_online": 111,
     "cheaper_online_percent": 28,
-    "cheaper_in_flyer": 165,
+    "cheaper_in_flyer": 166,
     "cheaper_in_flyer_percent": 42,
-    "similar_price": 118,
+    "similar_price": 117,
     "similar_price_percent": 30,
     "certified_fake_discounts": 34,
     "certified_real_discounts": 93,
     "median_saving_online_percent": 7.89
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 25703,
+    "flyer_offers_with_printed_previous_price": 25755,
     "with_printed_model_code": 641,
     "with_online_price_same_code": 442,
     "compared_after_removing_duplicates_and_conditional_prices": 394
@@ -78,9 +78,9 @@
      "flyer_price_eur": 1349.99,
      "flyer_previous_price_eur": 2348.99,
      "declared_discount_percent": 43,
-     "online_price_eur": 979.99,
+     "online_price_eur": 975,
      "online_shop": "Amazon",
-     "online_vs_flyer_percent": -27,
+     "online_vs_flyer_percent": -28,
      "certified_fake_discount": true,
      "valid_from": "2026-12-01",
      "valid_until": "2026-12-10",
@@ -283,7 +283,7 @@
      "online_shop": "eBay · yepponitalia",
      "online_vs_flyer_percent": 25,
      "certified_fake_discount": false,
-     "valid_from": "2026-12-04",
+     "valid_from": "2026-12-05",
      "valid_until": "2026-12-13",
      "flyer_page": 2,
      "url": "https://www.prezzinvista.it/volantino-unieuro-da-sfogliare/#p2-1"
@@ -358,7 +358,7 @@
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 62394,
+    "flyer_offers_with_printed_previous_price": 62418,
     "with_printed_model_code": 1633,
     "with_online_price_same_code": 1097,
     "compared_after_removing_duplicates_and_conditional_prices": 792
