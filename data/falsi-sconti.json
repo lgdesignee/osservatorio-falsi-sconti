@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-05T14:21:31.468Z",
+ "updated_at": "2026-12-06T20:11:39.021Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -34,9 +34,9 @@
     "median_saving_online_percent": 7.89
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 25755,
-    "with_printed_model_code": 641,
-    "with_online_price_same_code": 442,
+    "flyer_offers_with_printed_previous_price": 26343,
+    "with_printed_model_code": 647,
+    "with_online_price_same_code": 446,
     "compared_after_removing_duplicates_and_conditional_prices": 394
    },
    "chains": [
@@ -283,7 +283,7 @@
      "online_shop": "eBay · yepponitalia",
      "online_vs_flyer_percent": 25,
      "certified_fake_discount": false,
-     "valid_from": "2026-12-05",
+     "valid_from": "2026-12-06",
      "valid_until": "2026-12-13",
      "flyer_page": 2,
      "url": "https://www.prezzinvista.it/volantino-unieuro-da-sfogliare/#p2-1"
@@ -358,9 +358,9 @@
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 62418,
-    "with_printed_model_code": 1633,
-    "with_online_price_same_code": 1097,
+    "flyer_offers_with_printed_previous_price": 62824,
+    "with_printed_model_code": 1636,
+    "with_online_price_same_code": 1099,
     "compared_after_removing_duplicates_and_conditional_prices": 792
    },
    "chains": [
