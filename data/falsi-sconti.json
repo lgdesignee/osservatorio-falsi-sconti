@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-08T14:33:03.557Z",
+ "updated_at": "2026-12-09T08:23:38.425Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,23 +21,23 @@
    "month": "2026-12",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-12/",
    "summary": {
-    "discounted_offers_compared": 405,
-    "distinct_products": 309,
+    "discounted_offers_compared": 406,
+    "distinct_products": 310,
     "cheaper_online": 115,
     "cheaper_online_percent": 28,
-    "cheaper_in_flyer": 172,
-    "cheaper_in_flyer_percent": 42,
+    "cheaper_in_flyer": 173,
+    "cheaper_in_flyer_percent": 43,
     "similar_price": 118,
-    "similar_price_percent": 30,
+    "similar_price_percent": 29,
     "certified_fake_discounts": 34,
     "certified_real_discounts": 93,
     "median_saving_online_percent": 7.89
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 27492,
+    "flyer_offers_with_printed_previous_price": 28220,
     "with_printed_model_code": 663,
-    "with_online_price_same_code": 457,
-    "compared_after_removing_duplicates_and_conditional_prices": 405
+    "with_online_price_same_code": 458,
+    "compared_after_removing_duplicates_and_conditional_prices": 406
    },
    "chains": [
     {
@@ -67,6 +67,20 @@
      "certified_fake_discounts": 8,
      "certified_real_discounts": 14,
      "median_saving_online_percent": 7.79
+    },
+    {
+     "chain": "euronics",
+     "chain_name": "Euronics",
+     "discounted_offers_compared": 30,
+     "cheaper_online": 5,
+     "cheaper_online_percent": 17,
+     "cheaper_in_flyer": 21,
+     "cheaper_in_flyer_percent": 70,
+     "similar_price": 4,
+     "similar_price_percent": 13,
+     "certified_fake_discounts": 2,
+     "certified_real_discounts": 4,
+     "median_saving_online_percent": 7.14
     }
    ],
    "worst_cases": [
@@ -283,7 +297,7 @@
      "online_shop": "eBay · yepponitalia",
      "online_vs_flyer_percent": 25,
      "certified_fake_discount": false,
-     "valid_from": "2026-12-08",
+     "valid_from": "2026-12-09",
      "valid_until": "2026-12-13",
      "flyer_page": 2,
      "url": "https://www.prezzinvista.it/volantino-unieuro-da-sfogliare/#p2-1"
@@ -358,7 +372,7 @@
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 62824,
+    "flyer_offers_with_printed_previous_price": 62813,
     "with_printed_model_code": 1636,
     "with_online_price_same_code": 1099,
     "compared_after_removing_duplicates_and_conditional_prices": 792
