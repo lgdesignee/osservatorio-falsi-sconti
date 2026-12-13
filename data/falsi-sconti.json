@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-12T12:50:09.405Z",
+ "updated_at": "2026-12-12T20:19:24.052Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,23 +21,23 @@
    "month": "2026-12",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-12/",
    "summary": {
-    "discounted_offers_compared": 531,
+    "discounted_offers_compared": 530,
     "distinct_products": 402,
-    "cheaper_online": 150,
+    "cheaper_online": 149,
     "cheaper_online_percent": 28,
-    "cheaper_in_flyer": 230,
+    "cheaper_in_flyer": 229,
     "cheaper_in_flyer_percent": 43,
-    "similar_price": 151,
+    "similar_price": 152,
     "similar_price_percent": 29,
     "certified_fake_discounts": 45,
-    "certified_real_discounts": 130,
-    "median_saving_online_percent": 8.21
+    "certified_real_discounts": 129,
+    "median_saving_online_percent": 8.3
    },
    "funnel": {
     "flyer_offers_with_printed_previous_price": 32502,
     "with_printed_model_code": 882,
-    "with_online_price_same_code": 611,
-    "compared_after_removing_duplicates_and_conditional_prices": 531
+    "with_online_price_same_code": 610,
+    "compared_after_removing_duplicates_and_conditional_prices": 530
    },
    "chains": [
     {
@@ -57,15 +57,15 @@
     {
      "chain": "euronics",
      "chain_name": "Euronics",
-     "discounted_offers_compared": 109,
+     "discounted_offers_compared": 108,
      "cheaper_online": 30,
      "cheaper_online_percent": 28,
-     "cheaper_in_flyer": 56,
+     "cheaper_in_flyer": 55,
      "cheaper_in_flyer_percent": 51,
      "similar_price": 23,
      "similar_price_percent": 21,
      "certified_fake_discounts": 11,
-     "certified_real_discounts": 28,
+     "certified_real_discounts": 27,
      "median_saving_online_percent": 10.36
     },
     {
