@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-12T20:19:24.052Z",
+ "updated_at": "2026-12-13T17:28:26.102Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -23,18 +23,18 @@
    "summary": {
     "discounted_offers_compared": 530,
     "distinct_products": 402,
-    "cheaper_online": 149,
+    "cheaper_online": 148,
     "cheaper_online_percent": 28,
     "cheaper_in_flyer": 229,
     "cheaper_in_flyer_percent": 43,
-    "similar_price": 152,
+    "similar_price": 153,
     "similar_price_percent": 29,
     "certified_fake_discounts": 45,
     "certified_real_discounts": 129,
     "median_saving_online_percent": 8.3
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 32502,
+    "flyer_offers_with_printed_previous_price": 33066,
     "with_printed_model_code": 882,
     "with_online_price_same_code": 610,
     "compared_after_removing_duplicates_and_conditional_prices": 530
@@ -318,7 +318,7 @@
      "online_shop": "eBay · yepponitalia",
      "online_vs_flyer_percent": 25,
      "certified_fake_discount": false,
-     "valid_from": "2026-12-12",
+     "valid_from": "2026-12-13",
      "valid_until": "2026-12-13",
      "flyer_page": 2,
      "url": "https://www.prezzinvista.it/volantino-unieuro-da-sfogliare/#p2-1"
@@ -376,7 +376,7 @@
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 62876,
+    "flyer_offers_with_printed_previous_price": 63082,
     "with_printed_model_code": 1636,
     "with_online_price_same_code": 1099,
     "compared_after_removing_duplicates_and_conditional_prices": 792
