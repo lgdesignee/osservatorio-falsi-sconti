@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-17T13:25:38.467Z",
+ "updated_at": "2026-12-19T08:19:55.469Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -23,18 +23,18 @@
    "summary": {
     "discounted_offers_compared": 613,
     "distinct_products": 455,
-    "cheaper_online": 171,
+    "cheaper_online": 174,
     "cheaper_online_percent": 28,
     "cheaper_in_flyer": 261,
     "cheaper_in_flyer_percent": 43,
-    "similar_price": 181,
+    "similar_price": 178,
     "similar_price_percent": 29,
     "certified_fake_discounts": 53,
     "certified_real_discounts": 147,
-    "median_saving_online_percent": 8.3
+    "median_saving_online_percent": 8.21
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 43522,
+    "flyer_offers_with_printed_previous_price": 43698,
     "with_printed_model_code": 1035,
     "with_online_price_same_code": 705,
     "compared_after_removing_duplicates_and_conditional_prices": 613
