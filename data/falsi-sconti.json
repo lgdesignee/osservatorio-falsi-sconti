@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-19T20:20:07.622Z",
+ "updated_at": "2026-12-22T12:25:30.891Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -21,25 +21,39 @@
    "month": "2026-12",
    "url": "https://www.prezzinvista.it/falsi-sconti/2026-12/",
    "summary": {
-    "discounted_offers_compared": 613,
-    "distinct_products": 455,
-    "cheaper_online": 174,
-    "cheaper_online_percent": 28,
-    "cheaper_in_flyer": 261,
-    "cheaper_in_flyer_percent": 43,
-    "similar_price": 178,
+    "discounted_offers_compared": 663,
+    "distinct_products": 493,
+    "cheaper_online": 193,
+    "cheaper_online_percent": 29,
+    "cheaper_in_flyer": 278,
+    "cheaper_in_flyer_percent": 42,
+    "similar_price": 192,
     "similar_price_percent": 29,
-    "certified_fake_discounts": 53,
-    "certified_real_discounts": 147,
-    "median_saving_online_percent": 8.21
+    "certified_fake_discounts": 61,
+    "certified_real_discounts": 154,
+    "median_saving_online_percent": 8.44
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 43698,
-    "with_printed_model_code": 1035,
-    "with_online_price_same_code": 705,
-    "compared_after_removing_duplicates_and_conditional_prices": 613
+    "flyer_offers_with_printed_previous_price": 46383,
+    "with_printed_model_code": 1139,
+    "with_online_price_same_code": 766,
+    "compared_after_removing_duplicates_and_conditional_prices": 663
    },
    "chains": [
+    {
+     "chain": "euronics",
+     "chain_name": "Euronics",
+     "discounted_offers_compared": 182,
+     "cheaper_online": 58,
+     "cheaper_online_percent": 32,
+     "cheaper_in_flyer": 74,
+     "cheaper_in_flyer_percent": 41,
+     "similar_price": 50,
+     "similar_price_percent": 27,
+     "certified_fake_discounts": 23,
+     "certified_real_discounts": 37,
+     "median_saving_online_percent": 11.09
+    },
     {
      "chain": "trony",
      "chain_name": "Trony",
@@ -55,46 +69,32 @@
      "median_saving_online_percent": 8.21
     },
     {
-     "chain": "euronics",
-     "chain_name": "Euronics",
-     "discounted_offers_compared": 138,
-     "cheaper_online": 40,
+     "chain": "freeshop",
+     "chain_name": "Freeshop",
+     "discounted_offers_compared": 48,
+     "cheaper_online": 14,
      "cheaper_online_percent": 29,
-     "cheaper_in_flyer": 61,
-     "cheaper_in_flyer_percent": 44,
-     "similar_price": 37,
-     "similar_price_percent": 27,
-     "certified_fake_discounts": 16,
-     "certified_real_discounts": 31,
-     "median_saving_online_percent": 10.34
+     "cheaper_in_flyer": 17,
+     "cheaper_in_flyer_percent": 35,
+     "similar_price": 17,
+     "similar_price_percent": 36,
+     "certified_fake_discounts": 3,
+     "certified_real_discounts": 10,
+     "median_saving_online_percent": 7.61
     },
     {
      "chain": "leonardelli",
      "chain_name": "Leonardelli",
-     "discounted_offers_compared": 110,
+     "discounted_offers_compared": 114,
      "cheaper_online": 31,
-     "cheaper_online_percent": 28,
-     "cheaper_in_flyer": 39,
-     "cheaper_in_flyer_percent": 35,
+     "cheaper_online_percent": 27,
+     "cheaper_in_flyer": 43,
+     "cheaper_in_flyer_percent": 38,
      "similar_price": 40,
-     "similar_price_percent": 37,
+     "similar_price_percent": 35,
      "certified_fake_discounts": 10,
      "certified_real_discounts": 20,
      "median_saving_online_percent": 7.79
-    },
-    {
-     "chain": "freeshop",
-     "chain_name": "Freeshop",
-     "discounted_offers_compared": 49,
-     "cheaper_online": 13,
-     "cheaper_online_percent": 27,
-     "cheaper_in_flyer": 19,
-     "cheaper_in_flyer_percent": 39,
-     "similar_price": 17,
-     "similar_price_percent": 34,
-     "certified_fake_discounts": 3,
-     "certified_real_discounts": 10,
-     "median_saving_online_percent": 7.57
     },
     {
      "chain": "expert",
@@ -251,6 +251,23 @@
      "url": "https://www.prezzinvista.it/volantino-leonardelli-da-sfogliare/#p9-7"
     },
     {
+     "product": "Hisense 55ER8S",
+     "chain": "schiavotto",
+     "chain_name": "Schiavotto",
+     "also_in_flyers_of": [],
+     "flyer_price_eur": 749,
+     "flyer_previous_price_eur": 1299,
+     "declared_discount_percent": 42,
+     "online_price_eur": 634.95,
+     "online_shop": "eBay · prezzoforte",
+     "online_vs_flyer_percent": -15,
+     "certified_fake_discount": true,
+     "valid_from": "2026-12-19",
+     "valid_until": "2026-12-24",
+     "flyer_page": 2,
+     "url": "https://www.prezzinvista.it/volantino-schiavotto-da-sfogliare/#p2-1"
+    },
+    {
      "product": "LG D4R5010TSWS",
      "chain": "euronics",
      "chain_name": "Euronics",
@@ -266,23 +283,6 @@
      "valid_until": "2026-12-24",
      "flyer_page": 27,
      "url": "https://www.prezzinvista.it/volantino-euronics-da-sfogliare/#p27-5"
-    },
-    {
-     "product": "SAMSUNG SMART TV UE65M70HAUXZT",
-     "chain": "sinergy",
-     "chain_name": "Sinergy",
-     "also_in_flyers_of": [],
-     "flyer_price_eur": 599,
-     "flyer_previous_price_eur": 799,
-     "declared_discount_percent": 25,
-     "online_price_eur": 499,
-     "online_shop": "Mediaworld.it",
-     "online_vs_flyer_percent": -17,
-     "certified_fake_discount": true,
-     "valid_from": "2026-11-24",
-     "valid_until": "2026-12-03",
-     "flyer_page": 2,
-     "url": "https://www.prezzinvista.it/volantino-sinergy-da-sfogliare/#p2-2"
     }
    ],
    "flyer_wins": [
@@ -390,8 +390,8 @@
     "median_saving_online_percent": 9.84
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 63145,
-    "with_printed_model_code": 1641,
+    "flyer_offers_with_printed_previous_price": 63012,
+    "with_printed_model_code": 1640,
     "with_online_price_same_code": 1099,
     "compared_after_removing_duplicates_and_conditional_prices": 792
    },
@@ -760,8 +760,8 @@
     "median_saving_online_percent": 10.64
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 52666,
-    "with_printed_model_code": 1771,
+    "flyer_offers_with_printed_previous_price": 52943,
+    "with_printed_model_code": 1778,
     "with_online_price_same_code": 1149,
     "compared_after_removing_duplicates_and_conditional_prices": 926
    },
@@ -1144,8 +1144,8 @@
     "median_saving_online_percent": 9.68
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 16258,
-    "with_printed_model_code": 367,
+    "flyer_offers_with_printed_previous_price": 15517,
+    "with_printed_model_code": 366,
     "with_online_price_same_code": 207,
     "compared_after_removing_duplicates_and_conditional_prices": 181
    },
