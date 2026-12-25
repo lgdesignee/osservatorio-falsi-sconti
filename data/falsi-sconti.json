@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-24T12:25:07.933Z",
+ "updated_at": "2026-12-25T11:43:50.962Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -34,9 +34,9 @@
     "median_saving_online_percent": 8.44
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 46648,
-    "with_printed_model_code": 1139,
-    "with_online_price_same_code": 763,
+    "flyer_offers_with_printed_previous_price": 47252,
+    "with_printed_model_code": 1125,
+    "with_online_price_same_code": 755,
     "compared_after_removing_duplicates_and_conditional_prices": 661
    },
    "chains": [
@@ -57,12 +57,12 @@
     {
      "chain": "euronics",
      "chain_name": "Euronics",
-     "discounted_offers_compared": 180,
+     "discounted_offers_compared": 179,
      "cheaper_online": 56,
      "cheaper_online_percent": 31,
      "cheaper_in_flyer": 74,
      "cheaper_in_flyer_percent": 41,
-     "similar_price": 50,
+     "similar_price": 49,
      "similar_price_percent": 28,
      "certified_fake_discounts": 23,
      "certified_real_discounts": 37,
