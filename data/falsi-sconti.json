@@ -4,7 +4,7 @@
  "license": "CC BY 4.0 — cite Prezzi in Vista and link to the page",
  "page": "https://www.prezzinvista.it/falsi-sconti/",
  "method": "https://www.prezzinvista.it/falsi-sconti/#metodo",
- "updated_at": "2026-12-30T12:42:25.530Z",
+ "updated_at": "2026-12-31T13:09:49.915Z",
  "definitions": {
   "discounted_offers_compared": "flyer offers with a printed previous price and a printed model code, compared with an online offer (new items only) whose title carries the same model code. Recomputed on 12 October 2026 with this stricter rule: offers identified by name only are no longer counted",
   "cheaper_online": "the saved online price is at least 3% below the flyer price",
@@ -23,19 +23,19 @@
    "summary": {
     "discounted_offers_compared": 722,
     "distinct_products": 526,
-    "cheaper_online": 218,
+    "cheaper_online": 217,
     "cheaper_online_percent": 30,
     "cheaper_in_flyer": 296,
     "cheaper_in_flyer_percent": 41,
-    "similar_price": 208,
+    "similar_price": 209,
     "similar_price_percent": 29,
     "certified_fake_discounts": 70,
     "certified_real_discounts": 165,
     "median_saving_online_percent": 8.43
    },
    "funnel": {
-    "flyer_offers_with_printed_previous_price": 54150,
-    "with_printed_model_code": 1244,
+    "flyer_offers_with_printed_previous_price": 55896,
+    "with_printed_model_code": 1247,
     "with_online_price_same_code": 831,
     "compared_after_removing_duplicates_and_conditional_prices": 722
    },
@@ -44,15 +44,15 @@
      "chain": "leonardelli",
      "chain_name": "Leonardelli",
      "discounted_offers_compared": 166,
-     "cheaper_online": 56,
-     "cheaper_online_percent": 34,
+     "cheaper_online": 55,
+     "cheaper_online_percent": 33,
      "cheaper_in_flyer": 56,
      "cheaper_in_flyer_percent": 34,
-     "similar_price": 54,
-     "similar_price_percent": 32,
+     "similar_price": 55,
+     "similar_price_percent": 33,
      "certified_fake_discounts": 19,
      "certified_real_discounts": 29,
-     "median_saving_online_percent": 7.97
+     "median_saving_online_percent": 7.89
     },
     {
      "chain": "trony",
@@ -251,23 +251,6 @@
      "url": "https://www.prezzinvista.it/volantino-leonardelli-da-sfogliare/#p10-6"
     },
     {
-     "product": "LG FRIGORIFERO SIDE BY SIDE GMVS30SEPY",
-     "chain": "leonardelli",
-     "chain_name": "Leonardelli",
-     "also_in_flyers_of": [],
-     "flyer_price_eur": 1199,
-     "flyer_previous_price_eur": 1699,
-     "declared_discount_percent": 29,
-     "online_price_eur": 1051.65,
-     "online_shop": "Amazon",
-     "online_vs_flyer_percent": -12,
-     "certified_fake_discount": true,
-     "valid_from": "2026-12-28",
-     "valid_until": "2027-01-13",
-     "flyer_page": 25,
-     "url": "https://www.prezzinvista.it/volantino-leonardelli-da-sfogliare/#p25-7"
-    },
-    {
      "product": "LG Lavastoviglie DB597TXS",
      "chain": "euronics",
      "chain_name": "Euronics",
@@ -283,6 +266,23 @@
      "valid_until": "2026-12-24",
      "flyer_page": 32,
      "url": "https://www.prezzinvista.it/volantino-euronics-da-sfogliare/#p32-4"
+    },
+    {
+     "product": "LG LAVATRICE F4NX5011TKB",
+     "chain": "leonardelli",
+     "chain_name": "Leonardelli",
+     "also_in_flyers_of": [],
+     "flyer_price_eur": 569,
+     "flyer_previous_price_eur": 749,
+     "declared_discount_percent": 24,
+     "online_price_eur": 449.99,
+     "online_shop": "eBay · mecamedia",
+     "online_vs_flyer_percent": -21,
+     "certified_fake_discount": true,
+     "valid_from": "2026-12-28",
+     "valid_until": "2027-01-13",
+     "flyer_page": 24,
+     "url": "https://www.prezzinvista.it/volantino-leonardelli-da-sfogliare/#p24-3"
     }
    ],
    "flyer_wins": [
